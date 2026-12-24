@@ -17,3 +17,7 @@ The Lean statements SecretaryLP.weak and SecretaryLP.strict concern the finite l
 Particularly useful checks include whether the finite LP matches the source model, whether the gap in Section 6 is uniform in large horizons, and whether an equivalent result has appeared elsewhere.
 
 I used AI to develop the proofs, write the draft and formalize the finite LP in Lean.
+
+## License
+
+The Lean code in the source archive is under the [MIT license](LICENSE). The text of the draft (`Arac_I_v2.pdf` and `note.typ` in the archive) is not covered by it.
